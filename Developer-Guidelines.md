@@ -1,5 +1,9 @@
 ## Empfohlene Projektumgebung
 
+[VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=johnsoncodehk.volar) + [TypeScript Vue Plugin (Volar)](https://marketplace.visualstudio.com/items?itemName=johnsoncodehk.vscode-typescript-vue-plugin).
+
+Empfohlene VSCode Plugins sollten automatisch installiert werden, da diese in `.vscode/settings.json` geteilt werden.
+
 ## NPM Scripts
 
 Die folgenden NPM Scripts sind verfügbar:
@@ -76,5 +80,6 @@ Die Pre-Commits Hooks sind:
 - `lint` (staged-only)
 - `format` (staged-only)
 - `typecheck` (auf allen Files)
+  [commit-lint](https://commitlint.js.org/#/): Überprüft die Commit-Messages auf die [commit Konventionen](https://www.conventionalcommits.org/en/v1.0.0/#summary).
 
 ## Github Workflows
