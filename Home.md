@@ -1,4 +1,4 @@
-<img src="images/KIT_Logo.png" widht="200" height="200"></img>
+<img src="images/KIT_Logo.png" widht="150" height="150"></img>
 
 ## Was ist der Vertraulichkeits-Visualisierer?
 
