@@ -1,10 +1,7 @@
-## Inhalte
-1. [Was ist der Vertraulichkeits-Visualisierer?](#what)
-1. [Welches Problem versucht er zu lösen?](#problem)
-1. [Wie erreicht der Vertraulichkeits-Visualisierer seine Ziele?](#how)
+<img src="images/KIT_Logo.png" widht="200" height="200"></img>
 
-<h2 id="what">Was ist der Vertraulichkeits-Visualisierer?</h2>
+## Was ist der Vertraulichkeits-Visualisierer?
 
-<h2 id="problem">Welches Problem versucht er zu lösen?</h2>
+## Welches Problem versucht er zu lösen?
 
-<h2 id="how">Wie erreicht der Vertraulichkeits-Visualisierer seine Ziele?</h2>
+## Wie erreicht der Vertraulichkeits-Visualisierer seine Ziele?
