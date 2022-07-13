@@ -4,6 +4,16 @@
 
 Empfohlene VSCode Plugins sollten automatisch installiert werden, da diese in `.vscode/settings.json` geteilt werden.
 
+### Setzen des Mapbox API Keys
+
+**Wichtig**: Führe folgende Schritte durch:
+
+1. Erstelle einen neuen [Mapbox Token](https://docs.mapbox.com/help/getting-started/access-tokens/) für dieses Projekt. Es ist besser nicht den Default Token deines Accounts zu benutzen.
+2. Im Project **Root** (d.h. auf oberster Ebene, wo auch die ganzen anderen Konfigurationsdateien liegen), erstelle eine neue Datei `.env.local`
+3. Platziere `VITE_MAPBOX_API_KEY=YOUR_API_KEY` in dieser Datei, wobei `YOUR_API_KEY` dein in Schritt 1 erstellter Mapbox API Key ist.
+
+`.env.local` wird von Git ignoriert, sodass dein API Key nicht öffentlich auf das GitHub Repository hochgeladen wird.
+
 ## NPM Scripts
 
 Die folgenden NPM Scripts sind verfügbar:
