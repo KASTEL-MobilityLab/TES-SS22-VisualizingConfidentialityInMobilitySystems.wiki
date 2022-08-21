@@ -1,4 +1,13 @@
-## Empfohlene Projektumgebung
+1. [Empfohlene Projektumgebung](#empfohlene-projektumgebung)
+2. [Definition of Done](#definition-of-done)
+3. [NPM Scripts](#npm-scripts)
+4. [Github Workflows](#github-workflows)
+
+## Aufsetzen der Projektumgebung
+
+Hier wird beschrieben wie eine Projektumgebung aufgesetzt werden kann. Das Setzen des Mapbox API-Tokens ist erforderlich für das Starten der Anwendung, da ansonsten die Karte nicht angezeigt werden kann.
+
+### Empfohlene Projektumgebung
 
 [VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=johnsoncodehk.volar) + [TypeScript Vue Plugin (Volar)](https://marketplace.visualstudio.com/items?itemName=johnsoncodehk.vscode-typescript-vue-plugin).
 
@@ -8,11 +17,18 @@ Empfohlene VSCode Plugins sollten automatisch installiert werden, da diese in `.
 
 **Wichtig**: Führe folgende Schritte durch:
 
-1. Erstelle einen neuen [Mapbox Token](https://docs.mapbox.com/help/getting-started/access-tokens/) für dieses Projekt. Es ist besser nicht den Default Token deines Accounts zu benutzen.
+1. Erstelle einen neuen [Mapbox Token](https://docs.mapbox.com/help/getting-started/access-tokens/) für dieses Projekt. Dabei fallen **keine** Kosten an, da das kostenlose Kontingent von Mapbox sehr großzügig ist. Es ist besser nicht den Default Token deines Accounts zu benutzen, um den Überblick zu behalten.
 2. Im Project **Root** (d.h. auf oberster Ebene, wo auch die ganzen anderen Konfigurationsdateien liegen), erstelle eine neue Datei `.env.local`
 3. Platziere `VITE_MAPBOX_API_KEY=YOUR_API_KEY` in dieser Datei, wobei `YOUR_API_KEY` dein in Schritt 1 erstellter Mapbox API Key ist.
 
 `.env.local` wird von Git ignoriert, sodass dein API Key nicht öffentlich auf das GitHub Repository hochgeladen wird.
+
+## Definition of Done
+
+1. Die angebenen Anforderungen an die Funktionalität ist erreicht.
+2. Der Code ist ausreichend dokumentiert.
+3. Clean Code Kriterien sind eingehalten.
+4. Falls eine kritische Funktion für die Anwendung implementiert wird, muss diese ebenfalls ausreichend durch Unit Tests abgedeckt sein.
 
 ## NPM Scripts
 
