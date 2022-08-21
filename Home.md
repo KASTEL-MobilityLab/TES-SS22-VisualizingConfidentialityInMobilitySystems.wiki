@@ -1,5 +1,3 @@
-<img src="images/KIT_Logo.png" widht="150" height="150"></img>
-
 ## Was ist der Vertraulichkeits-Visualisierer?
 Der Vertraulichkeits-Visualisierer ist ein Demonstrator, auf dem sowohl für Laien als auch für technisch versierte Personen das Zusammenspiel von in Mobilitässystemen gesammleten Daten einfach veranschaulicht wird. Hierzu entwickeltenn wir eine Web-Anwendung, auf welcher der Nutzer die gesammelten Daten zufällig generierter Menschen im öffentlichen Nahverkehr aus der Sicht verschiedener Rollen (Nutzer, Stadt und Unternehmen) betrachten kann. Außerdem bieten wir mittels einer Farbskala einen schnellen Überblick darüber, wie
 sensibel die verschiedenen Daten sind und welches Risiko diese jeweils bergen. Darüber hinaus existieren weiterführende Informationen zu den jeweiligen Datentypen. Besonders interessierte Nutzer erlangen hiermit eine kurze Erklärung wehsalb ein bestimmtes Datum aus der jeweils ausgewählten Rolle (nicht) sichtbar ist, wie lange die Daten gespeichert werden und weshalb dem korrespondierenden Datentyp dass jeweilige Risiko zugeordnet wurde.
