@@ -127,4 +127,4 @@ Wenn der Push nicht auf den Main Branch erfolgt, sondern ein auf Feature-Branch,
 2. Wenn der Branch bereits eine Pull Request geöffnet hat, dann wird zusätzlich bei jedem Push der Build und die Tests durchgeführt.
 
 TODO: Verwendete Werkzeuge und Bibliotheken erläutern
-TODO: Eventuell Code Conventions
+TODO: Code Conventions
