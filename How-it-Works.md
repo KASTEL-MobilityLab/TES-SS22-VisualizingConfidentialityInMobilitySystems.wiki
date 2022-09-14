@@ -1,1 +1,1 @@
-UMl-Diagramme
+oberflächliches Klassendiagramm
