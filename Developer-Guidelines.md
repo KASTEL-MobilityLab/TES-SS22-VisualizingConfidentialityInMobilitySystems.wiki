@@ -106,7 +106,7 @@ Die Pre-Commits Hooks sind:
 - `lint` (staged-only)
 - `format` (staged-only)
 - `typecheck` (auf allen Files)
-  [commit-lint](https://commitlint.js.org/#/): Überprüft die Commit-Messages auf die [commit Konventionen](https://www.conventionalcommits.org/en/v1.0.0/#summary).
+- [commit-lint](https://commitlint.js.org/#/): Überprüft die Commit-Messages auf die [commit Konventionen](https://www.conventionalcommits.org/en/v1.0.0/#summary).
 
 ## Github Workflows
 
@@ -127,3 +127,4 @@ Wenn der Push nicht auf den Main Branch erfolgt, sondern ein auf Feature-Branch,
 2. Wenn der Branch bereits eine Pull Request geöffnet hat, dann wird zusätzlich bei jedem Push der Build und die Tests durchgeführt.
 
 TODO: Verwendete Werkzeuge und Bibliotheken erläutern
+TODO: Eventuell Code Conventions
