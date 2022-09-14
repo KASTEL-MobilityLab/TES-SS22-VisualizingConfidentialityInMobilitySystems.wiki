@@ -125,3 +125,5 @@ Wenn der Push nicht auf den Main Branch erfolgt, sondern ein auf Feature-Branch,
 1. Hat der Branch keine offene Pull-Request, wird nur der Code nur gelintet und auf Formatierung überprüft.
 
 2. Wenn der Branch bereits eine Pull Request geöffnet hat, dann wird zusätzlich bei jedem Push der Build und die Tests durchgeführt.
+
+TODO: Verwendete Werkzeuge und Bibliotheken erläutern
