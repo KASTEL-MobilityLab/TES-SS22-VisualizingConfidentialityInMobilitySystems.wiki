@@ -1,1 +1,2 @@
-oberflächliches Klassendiagramm
+Oberflächliches Klassendiagramm
+Erläuterung des Sequenzfluss (eventeull Sequenzflussdiagramm)
