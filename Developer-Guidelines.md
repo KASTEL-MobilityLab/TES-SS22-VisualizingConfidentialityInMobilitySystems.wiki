@@ -128,3 +128,4 @@ Wenn der Push nicht auf den Main Branch erfolgt, sondern ein auf Feature-Branch,
 
 TODO: Verwendete Werkzeuge und Bibliotheken erläutern
 TODO: Code Conventions
+TODO: Struktur des Repos
