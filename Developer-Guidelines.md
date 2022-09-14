@@ -1,3 +1,4 @@
+(Moritz)
 1. [Empfohlene Projektumgebung](#empfohlene-projektumgebung)
 2. [Definition of Done](#definition-of-done)
 3. [NPM Scripts](#npm-scripts)
