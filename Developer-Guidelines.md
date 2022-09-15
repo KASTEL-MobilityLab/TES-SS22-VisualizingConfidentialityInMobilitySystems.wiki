@@ -1,8 +1,10 @@
-(Moritz)
-1. [Empfohlene Projektumgebung](#empfohlene-projektumgebung)
+1. [Aufsetzen der Projektumgebung](#aufsetzen-der-projektumgebung)
 2. [Definition of Done](#definition-of-done)
-3. [NPM Scripts](#npm-scripts)
-4. [Github Workflows](#github-workflows)
+3. [Verwendete Werkzeuge und Bibliotheken](#verwendete-werkzeuge)
+4. [Code Konventionen](#code-konventionen)
+5. [Struktur des Repos](#struktur-des-repositories)
+6. [NPM Scripts](#npm-scripts)
+7. [Github Workflows](#github-workflows)
 
 ## Aufsetzen der Projektumgebung
 
@@ -30,6 +32,43 @@ Empfohlene VSCode Plugins sollten automatisch installiert werden, da diese in `.
 2. Der Code ist ausreichend dokumentiert.
 3. Clean Code Kriterien sind eingehalten.
 4. Falls eine kritische Funktion für die Anwendung implementiert wird, muss diese ebenfalls ausreichend durch Unit Tests abgedeckt sein.
+
+## Verwendete Werkzeuge und Bibliotheken
+
+Die wichtigsten verwendeten _Werkzeuge_ sind:
+
+- [Husky](<[https](https://typicode.github.io/husky/#/)>) ist zuständig für das Ausführen der [Pre-Commit Hooks](#pre-commit-hooks) und ist daher unerlässlich für die lokale Entwicklung. Es wird automatisch initialisiert, wenn die Projektumgebung aufgesetzt wird.
+- [ESLint](https://eslint.org/) wird für das Linten vom Code verwendet.
+- [Prettier](https://prettier.io/) wird für die automatische Formatierung des Codes verwendet.
+- [commit-lint](https://commitlint.js.org/#/) wird für die automatische Überprüfung der Commit Messages verwendet.
+
+Die wichtigsten verwendeten _Bibliotheken_ sind:
+
+- [Vue 3](https://v3.vuejs.org/) ist das Framework, welches für die Entwicklung der Anwendung verwendet wird.
+- [Leaflet](https://leafletjs.com/) ist für die Kartenfunktionalität zuständig und stellt viel Funktionalität für die Interaktion mit Markern bereit.
+- [Mapbox](https://www.mapbox.com/) stellt die Directions und Geocoding API bereit. Die [Directions API](https://docs.mapbox.com/api/navigation/directions/) wird dazu verwendet, indiviuelle Routen (z.B. eines E-Scooters) zur Laufzeit anzufragen und zu cachen. Die [Geocoding API](https://docs.mapbox.com/api/search/geocoding/) wird benutzt, um den Start- und Zielort von Trips von LatLngs in eine Straße umzuwandeln (_Reverse Geocoding_).
+
+## Code Konventionen
+
+Nachfolgend werden die wichtigsten Code Conventions aufgelistet, auf die wir uns im Team geinigt haben und deshalb die für die Entwicklung der Anwendung gelten.
+
+### Commit Konventionen
+
+Die Commit-Messages müssen den [commit Konventionen](https://www.conventionalcommits.org/en/v1.0.0/#summary) folgen. Dies wird automatisch von Commitlint geprüft und bei Fehlern blockiert.
+
+### Benennung von Variablen, Konstanten und Weiterem
+
+Die Benennung von Variablen folgt den generellen Typescript-Empfehlungen. Variablen und Funktionen werden in `camelCase` geschrieben. Dabei unterscheiden wir noch zwischen wirklichen Konstanten, die einmal definiert und nicht mehr geändert werden. Diese werden in `UPPER_CASE` definiert. Hierbei kann es etwas zu Verwirrung kommen, da in Typescript Variablen mit `let` und `const` initialisiert werden können, ESLint jedoch `const` preferiert. Daher soll laut ESLint auch ein Array, dessen Elemente sich ändern dürfen, mit `const` initialisiert werden.
+
+Klassen, Interfaces, Enums und Types werden in `PascalCase` geschrieben. Die Elemente von Enums werden ebenfalls in `PascalCase` geschrieben.
+
+### Formatierung
+
+Die Formatierung des Codes wird von Prettier übernommen und bei jedem Commit automatisch ausgeführt.
+
+### Struktur des Repositories
+
+TODO
 
 ## NPM Scripts
 
@@ -126,7 +165,3 @@ Wenn der Push nicht auf den Main Branch erfolgt, sondern ein auf Feature-Branch,
 1. Hat der Branch keine offene Pull-Request, wird nur der Code nur gelintet und auf Formatierung überprüft.
 
 2. Wenn der Branch bereits eine Pull Request geöffnet hat, dann wird zusätzlich bei jedem Push der Build und die Tests durchgeführt.
-
-TODO: Verwendete Werkzeuge und Bibliotheken erläutern
-TODO: Code Conventions
-TODO: Struktur des Repos
