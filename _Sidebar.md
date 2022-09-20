@@ -1,13 +1,20 @@
 - [Home][home]
 - [Developer Guidelines][dev-guide]
-  - [Allgemeines][dev-guide-allgemeines]
+  - [Allgemeines](Developer-Guidelines.md#allgemeines)
   - [Projektumgebung][dev-guide-projektumgebung]
+  - [Konventionen][dev-guide-konventionen]
+  - [Struktur des Repos][dev-guide-struktur]
+  - [Continuous Integration][dev-guide-ci]
+  - [NPM Scripts][dev-guide-npm-scripts]
 - [How it Works][how-it-works]
 - [How To Use][how-to-use]
 
 [home]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki
-[dev-guide]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/Developer-Guidelines
-[dev-guide-allgemeines]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/Developer-Guidelines-Allgemeines
-[dev-guide-projektumgebung]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/Developer-Guidelines-Projektumgebung
 [how-to-use]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/How-To-Use
 [how-it-works]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/How-it-Works
+[dev-guide]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/Developer-Guidelines
+[dev-guide-projektumgebung]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/Developer-Guidelines-Projektumgebung
+[dev-guide-konventionen]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/Developer-Guidelines-Konventionen
+[dev-guide-struktur]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/Developer-Guidelines-Struktur-des-Repositories
+[dev-guide-npm-scripts]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/Developer-Guidelines-NPM-Scripts
+[dev-guide-ci]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/Developer-Guidelines-Continuous-Integration
