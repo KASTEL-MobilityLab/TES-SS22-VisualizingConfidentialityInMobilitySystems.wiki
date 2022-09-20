@@ -1,5 +1,3 @@
-(Danial)
-//TODO: Abkürzen -> Kurze Einführung und 1 User Story einbinden (Danial)
 ## Was ist der Vertraulichkeits-Visualisierer?
 Der Vertraulichkeits-Visualisierer ist ein Demonstrator, auf dem sowohl für Laien als auch für technisch versierte Personen das Zusammenspiel von in Mobilitässystemen gesammleten Daten einfach veranschaulicht wird. Die nachfolgende User Story beschreibt einen exemplarischen Anwendungsfall des Vertraulichkeits-Visualisierers.
 
