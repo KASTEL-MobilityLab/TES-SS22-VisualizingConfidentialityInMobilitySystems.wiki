@@ -1,4 +1,4 @@
-# Confidentiality Visualizer Wiki
+# Inhalt
 
 - [Home][home]
 - [How it Works][how-it-works]
