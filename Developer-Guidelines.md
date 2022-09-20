@@ -1,4 +1,4 @@
-1. [Aufsetzen der Projektumgebung](dev_guide/Projektumgebung.md)
+1. [Aufsetzen der Projektumgebung](https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/Developer-Guidelines-Projektumgebung.md)
 2. [Definition of Done](#definition-of-done)
 3. [Verwendete Werkzeuge und Bibliotheken](#verwendete-werkzeuge)
 4. [Code Konventionen](#code-konventionen)
