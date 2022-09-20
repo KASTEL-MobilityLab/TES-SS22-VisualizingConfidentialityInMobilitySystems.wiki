@@ -1,6 +1,10 @@
 # Continuous Integration
 
+Im Folgenden werden die Github Workflows sowie die Pre-Commit-Hooks beschrieben.
+
 ## Github Workflows
+
+Um nicht nur lokal, sondern auch auf Github die Code-Qualität zu forcieren, werden die folgenden Github Workflows verwendet. Dabei unterscheiden wir zwei Fälle, damit nicht zu viele Workflow-Runs generiert werden, da auf unterschiedlichen Betriebssystemen und Versionen getestet wird.
 
 ## Push eines Commits auf den Main Branch
 

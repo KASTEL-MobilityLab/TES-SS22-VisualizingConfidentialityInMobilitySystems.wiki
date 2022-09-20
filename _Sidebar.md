@@ -2,10 +2,11 @@
 - [How it Works][how-it-works]
 - [How To Use][how-to-use]
 - [Developer Guidelines][dev-guide]
-  - [Allgemeines](Developer-Guidelines.md#allgemeines)
+  - [Allgemeines](Developer-Guidelines#allgemeines)
   - [Projektumgebung][dev-guide-projektumgebung]
   - [Konventionen][dev-guide-konventionen]
   - [Struktur des Repositories][dev-guide-struktur]
+  - [Verwendete Werkzeuge und Bibliotheken][dev-guide-tooling]
   - [Continuous Integration][dev-guide-ci]
   - [NPM Scripts][dev-guide-npm-scripts]
 
@@ -18,3 +19,4 @@
 [dev-guide-struktur]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/Developer-Guidelines-Struktur-des-Repositories
 [dev-guide-npm-scripts]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/Developer-Guidelines-NPM-Scripts
 [dev-guide-ci]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/Developer-Guidelines-Continuous-Integration
+[dev-guide-tooling]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/Developer-Guidelines-Verwendete-Werkzeuge-und-Bibliotheken
