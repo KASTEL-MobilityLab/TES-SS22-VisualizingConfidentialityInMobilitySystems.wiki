@@ -1,5 +1,7 @@
 # Konventionen
 
+Hier sind die _Definition of Done_ und einige Code Konventionen festgehalten.
+
 ## Definition of Done
 
 1. Die angegebenen Anforderungen an die Funktionalität sind erreicht.

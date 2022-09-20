@@ -1,6 +1,6 @@
 # Struktur des Repositories
 
-Das Repository ist folgt aufgebaut:
+Das Repository ist wie folgt aufgebaut:
 
 1. Generelle Konfigurationsdateien wie `package.json` oder `tsconfig.json` liegen im Root des Repos.
 2. In `public` befinden sich unter anderem die vordefinierten Daten wie Trips, Fahrzeuge oder Benutzer.

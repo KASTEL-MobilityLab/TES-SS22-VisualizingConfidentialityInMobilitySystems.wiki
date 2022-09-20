@@ -64,14 +64,3 @@ npm run test:unit
 # or
 npm run coverage
 ```
-
-## Pre-Commit Hooks
-
-Die Pre-Commit Hooks werden direkt mit `npm i` installiert. Manuell können diese mittels `npm run prepare` aktualisiert werden.
-
-Die Pre-Commits Hooks sind:
-
-- `lint` (staged-only)
-- `format` (staged-only)
-- `typecheck` (auf allen Files)
-- [commit-lint](https://commitlint.js.org/#/): Überprüft die Commit-Messages auf die [commit Konventionen](https://www.conventionalcommits.org/en/v1.0.0/#summary).

@@ -1,13 +1,13 @@
 - [Home][home]
+- [How it Works][how-it-works]
+- [How To Use][how-to-use]
 - [Developer Guidelines][dev-guide]
   - [Allgemeines](Developer-Guidelines.md#allgemeines)
   - [Projektumgebung][dev-guide-projektumgebung]
   - [Konventionen][dev-guide-konventionen]
-  - [Struktur des Repos][dev-guide-struktur]
+  - [Struktur des Repositories][dev-guide-struktur]
   - [Continuous Integration][dev-guide-ci]
   - [NPM Scripts][dev-guide-npm-scripts]
-- [How it Works][how-it-works]
-- [How To Use][how-to-use]
 
 [home]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki
 [how-to-use]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/How-To-Use

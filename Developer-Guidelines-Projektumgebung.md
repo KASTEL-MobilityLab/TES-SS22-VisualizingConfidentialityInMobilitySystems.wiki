@@ -17,3 +17,5 @@ Empfohlene VSCode Plugins sollten automatisch installiert werden, da diese in `.
 3. Platziere `VITE_MAPBOX_API_KEY=YOUR_API_KEY` in dieser Datei, wobei `YOUR_API_KEY` dein in Schritt 1 erstellter Mapbox API Key ist.
 
 `.env.local` wird von Git ignoriert, sodass dein API Key nicht öffentlich auf das GitHub Repository hochgeladen wird.
+
+## Debugging
