@@ -3,7 +3,7 @@
 Die wichtigsten verwendeten **Werkzeuge** sind:
 
 - [Volar](https://marketplace.visualstudio.com/items?itemName=johnsoncodehk.volar) ist ein essentielles VSCode Plugin für die Vue-Entwicklung mit Typescript.
-- [Husky]((<https://typicode.github.io/husky/#/>) ist zuständig für das Ausführen der [Pre-Commit Hooks](De#pre-commit-hooks) und ist daher unerlässlich für die lokale Entwicklung. Es wird automatisch initialisiert, wenn die Projektumgebung aufgesetzt wird.
+- [Husky](https://typicode.github.io/husky/#/) ist zuständig für das Ausführen der [Pre-Commit Hooks](De#pre-commit-hooks) und ist daher unerlässlich für die lokale Entwicklung. Es wird automatisch initialisiert, wenn die Projektumgebung aufgesetzt wird.
 - [ESLint](https://eslint.org/) wird für das Linten vom Code verwendet.
 - [Prettier](https://prettier.io/) wird für die automatische Formatierung des Codes verwendet.
 - [commit-lint](https://commitlint.js.org/#/) wird für die automatische Überprüfung der Commit Messages verwendet.
