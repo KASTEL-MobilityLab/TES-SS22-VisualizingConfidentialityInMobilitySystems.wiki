@@ -9,9 +9,9 @@ Hier sind die _Definition of Done_ und einige Code Konventionen festgehalten.
 3. Clean Code Kriterien sind eingehalten.
 4. Falls eine kritische Funktion für die Anwendung implementiert wird, muss diese ebenfalls ausreichend durch Unit Tests abgedeckt sein.
 
-Nachfolgend werden die wichtigsten Code Conventions aufgelistet, auf die wir uns im Team geeinigt haben. Diese folgen größtenteils dem [Google Typescript Styleguide](https://google.github.io/styleguide/tsguide.html).
-
 ## Code Konventionen
+
+Nachfolgend werden die wichtigsten Code Conventions aufgelistet, auf die wir uns im Team geeinigt haben. Diese folgen größtenteils dem [Google Typescript Styleguide](https://google.github.io/styleguide/tsguide.html).
 
 ### Commit Konventionen
 

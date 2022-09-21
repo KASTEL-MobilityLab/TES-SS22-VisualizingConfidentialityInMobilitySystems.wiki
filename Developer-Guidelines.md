@@ -28,4 +28,5 @@ Die Web-Anwendung unterstützt Chrome, Safari, Edge und Firefox mit den jeweils 
 Es wird immer die aktuellste Typescript-Version verwendet (momentan 4.8.3, Stand 21.09.2022). Die aktuellste Version kann in der `package.json` Datei gefunden werden.
 
 **Volar**: ^0.40.13 (Stand 21.09.2022)
+
 **Typescript Vue Plugin (Volar)**: ^0.40.13 (Stand 21.09.2022)
