@@ -19,3 +19,42 @@ Empfohlene VSCode Plugins sollten automatisch installiert werden, da diese in `.
 `.env.local` wird von Git ignoriert, sodass dein API Key nicht öffentlich auf das GitHub Repository hochgeladen wird.
 
 ## Debugging
+
+### Die aktuelle Test-Datei debuggen
+
+Um die aktuelle Test-Datei zu debuggen (wie z.B. `TripAnimator.spec.ts`), erstelle folgende Konfigurationsdatei: `.vscode/launch.json` mit dem Inhalt
+
+```json
+{
+  // For more information, visit: https://go.microsoft.com/fwlink/?linkid=830387
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "type": "node",
+      "request": "launch",
+      "name": "Debug Current Test File",
+      "autoAttachChildProcesses": true,
+      "skipFiles": ["<node_internals>/**", "**/node_modules/**"],
+      "program": "${workspaceRoot}/node_modules/vitest/vitest.mjs",
+      "args": ["run", "${relativeFile}"],
+      "smartStep": true,
+      "console": "integratedTerminal"
+    }
+  ]
+}
+```
+
+Nun kannst du eine Test-Datei öffnen und dann mit `F5` debuggen.
+
+### Debuggen mit dem Javascript Debug Terminal
+
+Die ganze Anwendung kann einfach ohne Konfigurationsdatei mittels des `Javascript Debug Terminal` von VSCode debugged werden:
+
+Alles was in dieser Konsole ausgeführt wird, wird automatisch debugged.
+
+1. Öffne ein neues Javascript Debug Terminal.
+   1. Über `Terminal` -> `New Terminal` -> `Javascript Debug Terminal`
+   2. Über `Ctrl` (`Cmd`) + `Shift` + `P` -> `Javascript Debug Terminal`
+2. Führe `npm run dev` aus.
+
+Alternativ kann es auch direkt mittels `Ctrl` (`Cmd`) + `Shift` + `P` -> `Debug: Debug npm Script` -> `dev` gestartet werden.
