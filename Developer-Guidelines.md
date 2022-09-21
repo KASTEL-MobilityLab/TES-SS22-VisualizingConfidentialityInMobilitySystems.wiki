@@ -12,7 +12,7 @@ Die folgenden Betriebssystem-Node-Paare werden über Github Workflows getestet (
 - Windows 10 (Windows Server 2022, basierend auf Version 21H2) mit Node 16
 - MacOS (Big Sur, 11) mit Node 16
 
-Außerdem funktioniert die Anwendung und Entwicklung auf der aktuellsten MacOS Monterey Version und Node 18.
+Außerdem funktioniert die Anwendung und Entwicklung auf der aktuellsten MacOS Monterey Version (12.6) und Node 18 (Stand 21.09.2022).
 
 ### Browser
 
