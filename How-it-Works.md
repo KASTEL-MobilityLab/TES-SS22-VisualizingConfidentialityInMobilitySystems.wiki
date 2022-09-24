@@ -1,10 +1,8 @@
-(Thomas)
-Oberflächliches Klassendiagramm
-Erläuterung des Sequenzfluss (eventeull Sequenzflussdiagramm)
 
 ## Anwendungsfalldiagramm
 
-![Klassendiagramm - Anwendungsfalldiagramm (1)](https://user-images.githubusercontent.com/104866616/192085262-e6ab9b94-4abb-4d8a-8f33-8dea5fee21bb.png)
+![Klassendiagramm - Anwendungsfalldiagramm (2)](https://user-images.githubusercontent.com/104866616/192095008-b050da58-70b5-442c-9baa-3cc2d0e03034.png)
+
 
 ## Aufbau des Programms
 
@@ -17,7 +15,6 @@ Der RiskManager verwaltet alles, was mit den verschiedenen Risikostufen und Erkl
 ![Klassendiagramm - Copy of Klassendiagramm (3)](https://user-images.githubusercontent.com/104866616/192084669-276c60b7-f32c-4b61-89e2-e3a2d25701ca.png)
 
 ### DataFields
-Es gibt vier verschieden Kategorien von DataFields: User, Payment, Trip und Vehicle. Jedes DataField kann über eine id identifiziert werden. Dabei kennt jeweils der Trip die ids der zu ihm gehörgien anderen DataFields. Von den Klassen Payment und Vehicle existieren jeweils Unterklassen. So kann zwischen verschiedenen Zahlungsarten und Fahrzeugen differenziert werden. 
-![Klassendiagramm - Copy of Klassendiagramm (4)](https://user-images.githubusercontent.com/104866616/192085474-4d35d98b-af67-400e-89ac-89003fb1d1aa.png)
-
-## Erklärung des Sequenzflusses
+Es gibt fünf verschieden Kategorien von DataFields: User, Payment, Trip, Vehicle und Company. Jedes DataField kann über eine id identifiziert werden. Dabei kennt jeweils der Trip die ids des zu ihm gehörgien User, Payment und Vehicle
+. Von den Klassen Payment und Vehicle existieren jeweils Unterklassen. So kann zwischen verschiedenen Zahlungsarten und Fahrzeugen differenziert werden. 
+![Klassendiagramm - Copy of Klassendiagramm (5)](https://user-images.githubusercontent.com/104866616/192095173-d82ee9a0-c1a9-4a26-98eb-b1c6dc9f0a0f.png)
