@@ -6,7 +6,28 @@ Hier wird beschrieben wie eine Projektumgebung aufgesetzt werden kann. Das Setze
 
 [VSCode](https://code.visualstudio.com/) + [Volar](https://marketplace.visualstudio.com/items?itemName=johnsoncodehk.volar) + [TypeScript Vue Plugin (Volar)](https://marketplace.visualstudio.com/items?itemName=johnsoncodehk.vscode-typescript-vue-plugin).
 
-Empfohlene VSCode Plugins sollten automatisch installiert werden, da diese in `.vscode/settings.json` geteilt werden.
+Installiere die empfohlenen VSCode Plugins werden (siehe `.vscode/settings.json`). Wenn Du das nicht möchtest, kannst du die Empfehlungen auch ignorieren. Prettier und ESLint, sowie die beiden Volar-Extensions oben sollten jedoch auf jeden Fall installiert sein.
+
+Stelle sicher, dass du Node und npm installiert hast und es ausführbar ist:
+
+```bash
+node -v
+npm -v
+```
+
+Falls das nicht der Fall ist, folge den [hier](https://docs.npmjs.com/downloading-and-installing-node-js-and-npm) beschriebenen Anweisungen.
+Für eine Liste von getesteten Versionen siehe [Betriebssyteme und Node-Versionen im Dev Guide](https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/Developer-Guidelines).
+
+Führe dann
+
+```bash
+npm install
+npm run build
+```
+
+aus um zu testen, ob der Build der Anwendung erfolgreich durchläuft. Für eine Übersicht von verfügbaren Befehlen wird auf den Abschnitt [NPM Scripts](Developer-Guidelines-NPM-Scripts) verwiesen.
+
+Husky sollte mit `npm install` die Pre-Commit Hooks initialisieren. Stelle sicher, dass alle Hooks funktionieren, indem Du beispielsweise einen Test-Commit mit kleinen Änderungen machst, die einen ESLint Error hervorrufen. Der Commit sollte blockiert werden.
 
 ## Setzen des Mapbox API Keys
 
