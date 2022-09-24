@@ -14,3 +14,6 @@ Die wichtigsten verwendeten **Bibliotheken** sind:
 - [Leaflet](https://leafletjs.com/) ist für die Kartenfunktionalität zuständig und stellt viel Funktionalität für die Interaktion mit Markern bereit.
 - [Mapbox](https://www.mapbox.com/) stellt die Directions und Geocoding API bereit. Die [Directions API](https://docs.mapbox.com/api/navigation/directions/) wird dazu verwendet, indiviuelle Routen (z.B. eines E-Scooters) zur Laufzeit anzufragen und zu cachen. Die [Geocoding API](https://docs.mapbox.com/api/search/geocoding/) wird benutzt, um den Start- und Zielort von Trips von LatLngs in eine Straße umzuwandeln (_Reverse Geocoding_).
 - [Bootstrap 5](https://getbootstrap.com/) wird für die erleichterte Gestaltung der Anwendung verwendet.
+- [Font Awesome](https://fontawesome.com/) wird für die Icons verwendet.
+
+  _Hinweis_: Einige wenige Icons (z.B. E-Scooter) werden von [Iconify](https://iconify.design/) über den [Iconify Icon Web Component](https://docs.iconify.design/iconify-icon/) bereitgestellt, da es kein äquivalentes Icon von Font Awesome gibt. Diese Komponente fragt die Icons von der Iconify API an, anstatt sie mit zu bundeln, wie es bei Font Awesome gemacht wird.
