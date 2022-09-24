@@ -77,3 +77,9 @@ Beispielsweise soll jeder User auch noch ein Adress-Feld haben.
 6. Falls die Tests trotzdem fehlschlagen, müssen die Daten im `src/backend/__tests__/data` angepasst werden. Hier müsste die `user`-Liste in `expectedData.ts` angepasst werden.
 
 ## Verbesserungsvorschläge
+
+Einige optionale Features konnten bei der Entwicklung nicht umgesetzt werden. Hier werden einige Vorschläge genannt, was in der momentanen Version noch verbessert werden könnte.
+
+1. Zufällige Generierung der Daten. Die Daten werden momentan statisch in `json`-Dateien definiert und zur Laufzeit eingelesen. Die definierten sind zwar größtenteils zufällig generiert worden, wechseln aber nicht bei jedem Laden der Website neu. Die Funktionalität dafür wurde im `RandomDataGenerator` bereits größtenteils implementiert. Jedoch muss dies in den `DataManager` integriert werden. Dafür könnte eine Schnittstelle des DataLoaders definiert werden, und dann ein Adapter (z.B. `class RandomDataLoader implements DataLoader`) umgesetzt werden, der dann im DataManager benutzt werden kann. Dazu muss aber auch der DataManager geringfügig abgeändert werden.
+2. Company-Dropdown. Es wäre hilfreich, wenn der Nutzer ein bestimmtes Unternehmen filtern könnte, z.B. KVV. Dazu könnte in der Navigationsleiste anstatt des Buttons `Company` eine Drop-Down Liste aller Unternehmen implementiert werden. Bei Auswahl eines bestimmten Unternehmens, werden dann zB nur die Fahrzeuge dieses Unternehmens angezeigt.
+3. Analog zum Company-Dropdown könnte ein User-Dropdown implementiert werden. Dies wurde allerdings von uns bewusst nicht umgesetzt, da es Verwirrung stiften könnte. Denn das würde bedeuten, dass alle Daten von Trips, die nicht zum ausgewählten User gehören, zensiert werden müssten. Dasselbe Problem kommt allerdings auch beim Company-Dropdown auf.
