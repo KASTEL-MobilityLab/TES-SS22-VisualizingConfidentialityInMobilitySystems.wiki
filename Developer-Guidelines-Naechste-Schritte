@@ -1,0 +1,79 @@
+# Nächste Schritte
+
+## Spezifische Schritte zum Erweitern der Funktionalität
+
+### Erweitern eines DataFields um ein Attribut
+
+Was muss man tun, wenn man ein Attribut zu einer DataField-Unterklasse hinzufügen möchte?
+
+Beispielsweise soll jeder User auch noch ein Adress-Feld haben.
+
+1. Füge das Attribut zu der Klasse hinzu. Dieses muss `public` sein und mit den entsprechenden Decorators versehen werden. In diesem könnte dies so aussehen:
+
+   ```typescript
+   import { Expose, Type } from "class-transformer";
+   export class User extends DataField {
+     // ...
+
+     @Expose()
+     @Type(() => Address)
+     address: Address;
+   }
+   ```
+
+2. Erweitere das `DataField`-Enum um den neuen Datentyp:
+
+   ```typescript
+   export enum DataField {
+     // ...
+     UserAddress = "address",
+   }
+   ```
+
+3. Erstelle einen neuen Eintrag im `public/data/risk/risk.json` mit den entsprechenden Werten für den Datentyp. In diesem Fall könnte dies so aussehen:
+
+   ```json
+   {
+     "dataType": "UserAddress",
+     "riskLevel": "Medium",
+     "roleVisibility": ["Company", "User"],
+     "explanation": {
+       "retentionPeriod": "stored_until_no_longer_necessary",
+       "riskLevelExplanation": {
+         "translationKey": "medium_risk_explanation",
+         "source": "https://gdpr-info.eu/issues/personal-data/"
+       }
+     }
+   }
+   ```
+
+   Der `dataType`-Wert muss mit dem in Schritt 2 definierten _Key_ (hier `UserAddress`) des Enums übereinstimmen.
+
+4. Füge einen neuen Eintrag für die Übersetzungen in `locales/explanations/explanation{ DE|EN }.json` hinzu:
+
+   ```json
+   {
+     "address": {
+       "isVisible": "Erklärung, wenn der Datentyp in der momentanen Rolle sichtbar ist.",
+       "isNotVisible": "Erklärung, wenn er nicht sichtbar ist"
+     }
+   }
+   ```
+
+   Möchte man keine individuelle Erklärung schreiben, kann man die Standard-Erklärungen benutzen:
+
+   ```json
+   "address": {
+      "isVisible": "@:explanation.data_is_visible",
+      "isNotVisible": "@:explanation.data_is_not_visible"
+    }
+   ```
+
+   Man kann einen Bezug zur aktuellen Rolle einbauen, indem man den Platzhalter `{ role }` im Erklärungs-String benutzt.
+
+5. Füge die Übersetzung für den Datentyp selbst hinzu:
+   In `locales/{de|en}.json`, füge unter `data` den neuen Key (hier `address`) mit der Übersetzung hinzu.
+
+6. Falls die Tests trotzdem fehlschlagen, müssen die Daten im `src/backend/__tests__/data` angepasst werden. Hier müsste die `user`-Liste in `expectedData.ts` angepasst werden.
+
+## Verbesserungsvorschläge

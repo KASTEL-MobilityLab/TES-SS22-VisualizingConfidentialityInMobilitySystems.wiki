@@ -10,6 +10,7 @@
   - [Verwendete Werkzeuge und Bibliotheken][dev-guide-tooling]
   - [Continuous Integration][dev-guide-ci]
   - [NPM Scripts][dev-guide-npm-scripts]
+  - [Nächste Schritte][dev-guide-next-steps]
 
 [home]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki
 [how-to-use]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/How-To-Use
@@ -21,3 +22,4 @@
 [dev-guide-npm-scripts]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/Developer-Guidelines-NPM-Scripts
 [dev-guide-tooling]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/Developer-Guidelines-Tooling
 [dev-guide-ci]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/Developer-Guidelines-Continuous-Integration
+[dev-guide-next-steps]: https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/wiki/Developer-Guidelines-Naechste-Schritte
