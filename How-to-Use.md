@@ -8,6 +8,3 @@ Durch Klicken auf ein Icon öffnet sich der Daten-Anzeiger, und es werden die Da
 
 Durch klicken auf ein Datum kann man außerdem ein Fenster mit ausführlicheren Informationen bezüglich des Risikos des Datums öffnen.
 ![image](https://user-images.githubusercontent.com/104866616/191677666-da366a2a-11fb-4d5c-9fca-85ba1eb501da.png)
-
-## Anwendungsfalldiagramm
-![Klassendiagramm - Anwendungsfalldiagramm](https://user-images.githubusercontent.com/104866616/191679118-0fb7e1a9-39fb-41ac-a4cc-9c4a982e6d83.png)
