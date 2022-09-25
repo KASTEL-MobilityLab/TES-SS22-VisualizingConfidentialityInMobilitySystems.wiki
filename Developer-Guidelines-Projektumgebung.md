@@ -34,7 +34,7 @@ Husky sollte mit `npm install` die Pre-Commit Hooks initialisieren. Stelle siche
 **Wichtig**: Führe folgende Schritte durch:
 
 1. Erstelle einen neuen [Mapbox Token](https://docs.mapbox.com/help/getting-started/access-tokens/) für dieses Projekt. Dabei fallen **keine** Kosten an, da das kostenlose Kontingent von Mapbox sehr großzügig ist. Es ist besser nicht den Default Token deines Accounts zu benutzen, um den Überblick zu behalten.
-2. Im Project **Root** (d.h. auf oberster Ebene, wo auch die ganzen anderen Konfigurationsdateien liegen), erstelle eine neue Datei `.env.local`
+2. Im Projekt **Root** (d.h. auf oberster Ebene, wo auch die ganzen anderen Konfigurationsdateien liegen), erstelle eine neue Datei `.env.local`
 3. Platziere `VITE_MAPBOX_API_KEY=YOUR_API_KEY` in dieser Datei, wobei `YOUR_API_KEY` dein in Schritt 1 erstellter Mapbox API Key ist.
 
 `.env.local` wird von Git ignoriert, sodass dein API Key nicht öffentlich auf das GitHub Repository hochgeladen wird.
@@ -65,7 +65,7 @@ Um die aktuelle Test-Datei zu debuggen (wie z.B. `TripAnimator.spec.ts`), erstel
 }
 ```
 
-Nun kannst du eine Test-Datei öffnen und dann mit `F5` debuggen.
+Nun kannst Du eine Test-Datei öffnen und dann mit `F5` debuggen.
 
 ### Debuggen mit dem Javascript Debug Terminal
 

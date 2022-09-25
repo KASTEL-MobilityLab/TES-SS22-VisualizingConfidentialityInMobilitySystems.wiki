@@ -6,7 +6,7 @@ In den Developer Guidelines befinden sich die wichtigsten Informationen um die A
 
 ### Betriebssysteme und Node-Versionen
 
-Die folgenden Betriebssystem-Node-Paare werden über Github Workflows getestet (Stand 21.09.22). Dies kann sich ändern, da jeweils die aktuellsten stabilen Versionen von den Github Runner Images benutzt:
+Die folgenden Betriebssystem-Node-Paare werden über Github Workflows getestet (Stand 21.09.22). Dies kann sich ändern, da jeweils die aktuellsten stabilen Versionen von den Github Runner Images benutzt werden:
 
 - Linux (Ubuntu 20.04) mit Node 14, 16 und 18
 - Windows 10 (Windows Server 2022, basierend auf Version 21H2) mit Node 16

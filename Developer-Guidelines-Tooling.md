@@ -10,9 +10,9 @@ Die wichtigsten verwendeten **Werkzeuge** sind:
 
 Die wichtigsten verwendeten **Bibliotheken** sind:
 
-- [Vue 3](https://v3.vuejs.org/) ist das Framework, welches für die Entwicklung der Anwendung verwendet wird.
+- [Vue 3](https://v3.vuejs.org/) ist das Frontend-Framework, welches für die Entwicklung der Web-Anwendung verwendet wird.
 - [Leaflet](https://leafletjs.com/) ist für die Kartenfunktionalität zuständig und stellt viel Funktionalität für die Interaktion mit Markern bereit.
-- [Mapbox](https://www.mapbox.com/) stellt die Directions und Geocoding API bereit. Die [Directions API](https://docs.mapbox.com/api/navigation/directions/) wird dazu verwendet, indiviuelle Routen (z.B. eines E-Scooters) zur Laufzeit anzufragen und zu cachen. Die [Geocoding API](https://docs.mapbox.com/api/search/geocoding/) wird benutzt, um den Start- und Zielort von Trips von LatLngs in eine Straße umzuwandeln (_Reverse Geocoding_).
+- [Mapbox](https://www.mapbox.com/) stellt die Directions und Geocoding , sowie die Static Tiles API bereit. Die [Directions API](https://docs.mapbox.com/api/navigation/directions/) wird dazu verwendet, indiviuelle Routen (z.B. eines E-Scooters) zur Laufzeit anzufragen und zu cachen. Die [Geocoding API](https://docs.mapbox.com/api/search/geocoding/) wird benutzt, um den Start- und Zielort von Trips von LatLngs in eine Straße umzuwandeln (_Reverse Geocoding_). Die [Static Tiles API](https://docs.mapbox.com/api/maps/static-tiles/) ist sozusagen das "Karten-Backend" für Leaflet und wird für die Darstellung der Karte verwendet.
 - [Bootstrap 5](https://getbootstrap.com/) wird für die erleichterte Gestaltung der Anwendung verwendet.
 - [Font Awesome](https://fontawesome.com/) wird für die Icons verwendet.
 
