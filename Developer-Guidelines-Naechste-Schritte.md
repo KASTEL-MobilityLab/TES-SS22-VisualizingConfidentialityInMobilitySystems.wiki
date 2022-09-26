@@ -76,6 +76,29 @@ Beispielsweise soll jeder User auch noch ein Adress-Feld haben.
 
 6. Falls die Tests trotzdem fehlschlagen, müssen die Daten im `src/backend/__tests__/data` angepasst werden. Hier müsste die `user`-Liste in `expectedData.ts` angepasst werden.
 
+## Offene Probleme
+
+### Vue Versions-update auf 3.2.39
+
+Momentan gibt es mit der neusten Vue Version 3.2.39 ein Problem mit dem Typecheck, da mit dieser Patch-Version Typescript Type-Fehler in Vue behoben wurden (für Details der Fehlermeldungen, siehe Github Actions in der [PR vom Dependabot](https://github.com/KASTEL-MobilityLab/TES-SS22-VisualizingConfidentialityInMobilitySystems/pull/219). Behebt man allerdings diese Typecheck-Fehler, dann verlieren die Erklärungen in `ExplanationContent.vue` die Reaktivität, werden also nicht mehr geupdatet, wenn sich etwas im DataManager verändert. Das gleiche passiert für die Anzeige im DataViewer. Alle Probleme hängen mit der `ComputedRef`-Funktionalität von Vue zusammen, welche für diese Reaktivität verwendet werden.
+
+Viele Fehler sind von der Form `Type 'ComputedRef<T>' is not assignable to type 'T'` wobei `T` in diesem Fall `string` oder `DataModule` ist. Man kann diesen Fehler wie folgt beheben:
+Als Beispiel ist hier das `ExplanationContent.vue` in Zeile 112 bis 116:
+
+Momentan sieht es so aus, dass `InfoCard.vue` Strings als Eingabe akzeptiert. Die Argumente wie zB `visibilityExplanationTitle` sind jedoch vom Typ `ComputedRef<string>`. Daher der Fehler wie oben beschrieben.
+
+```typescript
+    <InfoCard
+      :title="visibilityExplanationTitle"
+      :content="visibilityExplanation"
+      :source="visibilityExplanationSource"
+    />
+```
+
+Man löst dies, indem man bspw `visibilityExplanationTitle` durch `visibilityExplanationTitle.value` ersetzt.
+Dieser Fehler kam vorher nicht auf, da Vue reaktive Komponenten im Template automatisch "unwrapped". Dies scheint nun nicht mehr der Fall zu sein, oder es ist ein Fehler aufseiten von Vue.
+Behebt man nun den Fehler wie eben beschrieben, verlieren die Komponenten ihre Reaktivität.
+
 ## Verbesserungsvorschläge
 
 Einige optionale Features konnten bei der Entwicklung nicht umgesetzt werden. Hier werden einige Vorschläge genannt, was in der momentanen Version noch verbessert werden könnte.
