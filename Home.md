@@ -1,12 +1,12 @@
 ## Was ist der Vertraulichkeits-Visualisierer?
 
-Der Vertraulichkeits-Visualisierer ist ein Demonstrator, auf dem sowohl für Laien als auch für technisch versierte Personen das Zusammenspiel von in Mobilitässystemen gesammleten Daten einfach veranschaulicht wird. Die nachfolgende User Story beschreibt einen exemplarischen Anwendungsfall des Vertraulichkeits-Visualisierers.
+Der Vertraulichkeits-Visualisierer ist ein Demonstrator, auf dem sowohl für Laien als auch für technisch versierte Personen das Zusammenspiel von in Mobilitässystemen gesammelten Daten einfach veranschaulicht wird. Die nachfolgende User Story beschreibt einen exemplarischen Anwendungsfall des Vertraulichkeits-Visualisierers.
 
 ## User Story
 
 ### Personenbeschreibung Mick Sainz
 
-Der gebürtige Karlsruher Mick Sainz arbeitet seit seinem Studienabschluss im Bereich der Pädagogik am Karlsruher Institut für Technologie (KIT) als Deutsch- und Englischlehrer eines Gymnasiums in Karlsruhe. In seinem Alltag möchte Mick möglichst klimaneutral leben, weshalb er überwiegend sein Fahrrad verwendet, um zur Arbeit zu fahren und kleinere Einkäufe und Aufgaben zu erledigen. Um größere Einkäufe zu erledigen, greift Mick auf öffentliche Verkehrsmittel wie die Straßenbahn oder auf Fahrzeuge von Carsharing-Anbietern (z.B. Stadtmobil) zurück.
+Der gebürtige Karlsruher Mick Sainz arbeitet seit seinem Studienabschluss im Bereich der Pädagogik am Karlsruher Institut für Technologie (KIT) als Deutsch- und Mathelehrer eines Gymnasiums in Karlsruhe. In seinem Alltag möchte Mick möglichst klimaneutral leben, weshalb er überwiegend sein Fahrrad verwendet, um zur Arbeit zu fahren und kleinere Einkäufe und Aufgaben zu erledigen. Um größere Einkäufe zu erledigen, greift Mick auf öffentliche Verkehrsmittel wie die Straßenbahn oder auf Fahrzeuge von Carsharing-Anbietern (z.B. Stadtmobil) zurück.
 
 ### Psychografie (Einstellungen, Interessen, Motivationen und Pains)
 
